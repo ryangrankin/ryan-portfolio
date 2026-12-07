@@ -310,7 +310,7 @@ export const projects: Project[] = [
   ],
   image: "/projects/pixelboard.png",
   color: "#e4e7f5",
-  featured: true,
+  featured: false,
   status: "Live",
   projectType: "Independent Client Project",
 
