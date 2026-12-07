@@ -295,53 +295,65 @@ export const projects: Project[] = [
   },
 
   {
-    slug: "spark-studios-pixelboard",
-    title: "Spark Studios — Pixelboard",
-    category: "Educational Technology · Collaborative Project",
-    description:
-      "A collaborative educational technology project connecting digital development with hands-on LEGO design. My contributions included developing a student branch that enabled students to deploy their changes independently.",
-    role: "Software Developer",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "GitHub",
-      "Vercel",
-    ],
-    image: "/projects/pixelboard.png",
-    color: "#e4e7f5",
-    featured: false,
-    status: "Collaborative project",
-    projectType: "Educational technology development",
+  slug: "spark-studios-pixelboard",
+  title: "Spark Studios — Pixelboard",
+  category: "Client Project · Full-Stack Development",
+  description:
+    "A custom interactive pixel-art application developed for Spark Studios, allowing students to create digital designs that can be recreated on a physical pixelboard. The platform includes student submissions, administrative approval workflows, printable designs, and public galleries.",
+  role: "Independent Full-Stack Developer",
+  technologies: [
+    "Next.js",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL",
+    "Vercel",
+  ],
+  image: "/projects/pixelboard.png",
+  color: "#e4e7f5",
+  featured: true,
+  status: "Live",
+  projectType: "Independent Client Project",
 
-    background:
-      "The Spark Studios Pixelboard project connects software development with hands-on LEGO activities, providing students with an opportunity to engage with digital design and technology through a physical creative project. An important objective was to allow students to participate in the development process rather than simply use a finished application.",
+  background:
+    "Spark Studios needed a digital platform that would allow students to design artwork for a physical 24×24 pixelboard. The application needed to be accessible to children while providing administrators with the tools to review, organize, print, and display student artwork. I worked directly with the client to understand their requirements and independently developed a custom application to support this workflow.",
 
-    contributions: [
-      "Contributed to the development of the educational web application.",
-      "Created a dedicated student development branch within the project's GitHub repository.",
-      "Configured a development workflow that enabled students to deploy their changes independently.",
-      "Supported a collaborative environment where students could participate in software development.",
-      "Worked within an existing codebase and collaborative development workflow.",
-    ],
+  contributions: [
+    "Independently designed and developed the full-stack web application.",
+    "Collaborated directly with the client to gather requirements and incorporate feedback throughout development.",
+    "Built an interactive 24×24 pixel-art editor designed for young users.",
+    "Implemented a Supabase database for persistent storage of student designs and submissions.",
+    "Developed an administrative dashboard for reviewing, approving, rejecting, printing, and deleting submitted designs.",
+    "Created printable build sheets to help students recreate digital designs on the physical pixelboard.",
+    "Developed a public gallery displaying approved student artwork.",
+    "Implemented an administrative photo upload system that connects photographs of completed physical pixelboards with their original digital designs.",
+    "Developed publishing and archiving functionality for physical pixelboard photographs.",
+    "Configured database access policies, authentication, and application deployment.",
+  ],
 
-    features: [
-      "Digital and physical LEGO design integration",
-      "Dedicated student development branch",
-      "Independent student deployments",
-      "Collaborative software development workflow",
-    ],
+  features: [
+    "Interactive 24×24 pixel-art editor",
+    "Student design submissions",
+    "Administrative approval and rejection workflows",
+    "Submission history and management",
+    "Printable physical pixelboard build sheets",
+    "Public student artwork gallery",
+    "Physical pixelboard photo uploads",
+    "Side-by-side digital designs and completed artwork",
+    "Photo publishing and archiving",
+    "Persistent database storage",
+  ],
 
-    development:
-      "A central consideration was providing students with the ability to experiment with software development without interfering with the primary application. Establishing a separate student branch and deployment workflow created an environment in which students could make changes, explore development concepts, and see their work reflected in a deployed application.",
+  development:
+    "The application was developed using Next.js and TypeScript, with Supabase providing database storage and authentication. Development followed an iterative, client-driven process in which new features were introduced in response to feedback and practical requirements. Particular attention was given to creating a child-friendly design interface while ensuring that administrators could independently manage submissions, generate printable designs, and maintain public galleries without requiring technical knowledge.",
 
-    outcome:
-      "The project supported student participation in the software development process while maintaining separation between student experimentation and the primary application. It demonstrates my interest in making technical development accessible to younger and nontechnical users.",
+  outcome:
+    "The completed application provides Spark Studios with a digital workflow connecting student creativity to hands-on physical artwork. Students can independently create and submit designs, while administrators can review submissions, generate printable build sheets, and showcase both digital designs and completed physical pixelboards. The project demonstrates my ability to independently deliver a full-stack application tailored to a client's specific operational and educational needs.",
 
-    links: [
-  {
-    label: "View live application",
-    url: "https://pixelboard-coral.vercel.app",
-  },
-],
-  },
+  links: [
+    {
+      label: "View Live Application",
+      url: "https://pixelboard-coral.vercel.app",
+    },
+  ],
+},
 ];
